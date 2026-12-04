@@ -190,6 +190,15 @@ h2{font-size:30px;font-weight:600;margin-bottom:20px}
 
 .venue-facts{margin-top:12px}
 
+/* The roster: shape two again, hairline-separated full-width rows. Photographs
+   and one-line biographies extend a row downwards without a new shape. */
+.people{list-style:none;margin:0;padding:0;border-top:1px solid var(--rule-row)}
+.people li{
+  padding-block:15px;
+  border-bottom:1px solid var(--rule-row);
+  font-size:18px;font-weight:600;
+}
+
 .registration{background:var(--panel)}
 .reg-panel{
   border:1px solid #d9e2e0;background:var(--page);
@@ -356,7 +365,12 @@ h2{font-size:30px;font-weight:600;margin-bottom:20px}
 /* ----------------------------------------------------------- responsive */
 @media (max-width:1000px){
   .shell{width:calc(100% - 48px)}
-  .site-header nav{gap:18px;font-size:15px}
+  /* Six nav items plus the button need every pixel here, or the row wraps
+     well above the width where the header is meant to reflow. */
+  .site-header nav{gap:16px;font-size:15px}
+  .site-header nav .cta{padding:9px 13px}
+  .brand img{width:70px}
+  .brand b{font-size:18px}
   .cfp-topics{grid-template-columns:1fr;gap:32px}
 }
 

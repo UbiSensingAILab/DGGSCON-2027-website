@@ -26,6 +26,10 @@ const css = () => read('assets/styles.css');
 
 const CMT = 'The Microsoft CMT service was used for managing the peer-reviewing process for this conference. This service was provided for free by Microsoft and they bore all expenses, including costs for Azure cloud services as well as for software development and support.';
 
+// The organizing committee, from the roster in the private planning repository.
+// Both pages must name the same people; a name dropped from one is a bug.
+const COMMITTEE = ['Steve Liang', 'Sara Saidi', 'Erin Li', 'Jérôme St-Louis'];
+
 const VOID_TAGS = new Set(['meta', 'link', 'img', 'br', 'hr', 'input', 'source', 'area', 'col', 'base', 'embed', 'param', 'track', 'wbr']);
 
 const REQUIRED_ASSETS = [
@@ -225,6 +229,21 @@ check('cmt-verbatim', () => {
     }
   }
   return bad.length ? { ok: false, detail: bad.join('; ') } : { ok: true };
+});
+
+check('committee-named', () => {
+  const bad = [];
+  const section = read('index.html').match(/<section[^>]*\bid="organizers"[\s\S]*?<\/section>/)?.[0];
+  if (!section) return { ok: false, detail: 'index.html has no #organizers section' };
+  const home = stripTags(section);
+  for (const name of COMMITTEE) if (!home.includes(name)) bad.push(`index.html omits ${name}`);
+  const contact = read('call-for-participation.html').match(/<section[^>]*\bid="contact"[\s\S]*?<\/section>/)?.[0];
+  if (!contact) bad.push('call-for-participation.html has no #contact section');
+  else {
+    const cfp = stripTags(contact);
+    for (const name of COMMITTEE) if (!cfp.includes(name)) bad.push(`call-for-participation.html omits ${name}`);
+  }
+  return bad.length ? { ok: false, detail: bad.slice(0, 4).join('; ') } : { ok: true };
 });
 
 check('dates-match-cfp', () => {

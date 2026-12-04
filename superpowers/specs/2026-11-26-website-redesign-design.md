@@ -404,10 +404,38 @@ participation, so it is not published anywhere on the redesigned site. Confirmed
 on 2026-11-26: dropping it is intended, not an oversight. Do not reinstate it unless the
 CFP gains it.
 
+### Organizing committee
+
+Added 2026-12-04 at Erin's request: the site named only Erin, which was not enough.
+The homepage gains an `#organizers` section between Venue and Registration, and
+`Organizers` joins the nav — nav items and sections stay in the same order, which the
+`anchors` check enforces.
+
+Four members are named: **Dr. Steve Liang, Dr. Sara Saidi, Dr. Erin Li, Jérôme
+St-Louis**. The spellings come from the private planning repository
+(`committee/steering-committee-roster.md`, `committee/founding-history.md`, and the
+2026-10-30 minutes, which name "Dr. Sara Saidi" and "Dr. Steve Liang" as the two
+conference chairs). The call for participation's own source still reads "Other chairs:
+TBC", so the website is ahead of it; update the source when it is next revised.
+
+**Names only, no roles.** Erin asked for names for now. Three of the four roles are
+recorded — Steve and Sara as conference chairs, Erin as Programme Committee co-chair —
+but Jérôme's is only *proposed* (International Advisory Board Co-Chair, proposed
+2026-10-13, acceptance not minuted). Labelling three and leaving one blank would read as
+an omission, and inventing his is forbidden. Add roles when all four are settled.
+
+The roster uses **shape two** — hairline-separated full-width rows, the same `.rows`
+idiom as Important dates and Venue — rather than a card grid, so it adds no new column
+count to the page. Photographs and short biographies, which Erin wants later, extend
+each row downwards without changing the shape.
+
+A `committee-named` check asserts the `#organizers` section exists and that both pages
+name all four people, so the two pages cannot drift apart.
+
 ## Open, not blocking
 
 - The registration link URL does not exist yet; the placeholder stands until it does.
-- Keynote speakers, the detailed schedule and committee names are unannounced; each
-  has a "will be published here" line.
+- Keynote speakers and the detailed schedule are unannounced; each has a "will be
+  published here" line. Committee roles, headshots and biographies are the same.
 - There is one Banff photograph. If the Venue section should carry its own image
   later, a second photograph is needed rather than reusing the hero.
