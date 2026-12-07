@@ -315,6 +315,20 @@ check('no-hedging', () => {
   return bad.length ? { ok: false, detail: bad.join('; ') } : { ok: true };
 });
 
+check('no-primacy-claim', () => {
+  // DGGSCon 2027 is the first of its own series, not the first international
+  // meeting on DGGS — OGC and AGILE held those, and the people best placed to
+  // notice are the ones we are inviting. Keep "first" bound to DGGSCon.
+  const bad = [];
+  for (const page of PAGES) {
+    const s = read(page).toLowerCase();
+    for (const w of ['1st international conference', 'first international conference', 'first conference dedicated', 'first-ever']) {
+      if (s.includes(w)) bad.push(`${page}: "${w}"`);
+    }
+  }
+  return bad.length ? { ok: false, detail: bad.join('; ') } : { ok: true };
+});
+
 check('no-ai-tells', () => {
   const bad = [];
   for (const page of PAGES) {

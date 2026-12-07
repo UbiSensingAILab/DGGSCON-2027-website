@@ -183,7 +183,8 @@ Above the sections, in order:
    `scroll-margin-top: 70px` on sections so headings do not hide behind it.
 2. **Hero** — Banff photograph full-bleed, gradient overlay
    (`rgba(10,30,32,.22)` to `rgba(10,30,32,.84)`), with: `DGGSCon 2027`; the formal
-   title *1st International Conference on Discrete Global Grid Systems*; one meta line
+   title *International Conference on Discrete Global Grid Systems* (see **Conference
+   name**, below); one meta line
    reading `25–27 October 2027 · Banff Centre, Banff, Alberta, Canada`; a single
    "Call for Participation" button, and no photo credit. One button only — a second
    competes with the primary action for no gain.
@@ -199,7 +200,7 @@ Below the sections: the **hosts band**, then the footer.
 
 The approved mockup is the copy source, not a description of one. Text that is fixed:
 
-**Hero.** `DGGSCon 2027` / *1st International Conference on Discrete Global Grid Systems* /
+**Hero.** `DGGSCon 2027` / *International Conference on Discrete Global Grid Systems* /
 `25–27 October 2027 · Banff Centre, Banff, Alberta, Canada` / button `Call for Participation`.
 **No photo credit.** The Pexels License requires none, and Erin chose to carry none rather
 than mark a licence the photograph does not have.
@@ -403,6 +404,34 @@ The previous site published "Sunday, October 24 — Arrival". It is **not** in t
 participation, so it is not published anywhere on the redesigned site. Confirmed by Erin
 on 2026-11-26: dropping it is intended, not an oversight. Do not reinstate it unless the
 CFP gains it.
+
+### Conference name
+
+Changed 2026-12-07. The site called DGGSCon 2027 the **1st International Conference on
+Discrete Global Grid Systems**. Erin flagged that this claims to be the first ever
+international conference on DGGS, which is not true — OGC has run DGGS workshops, and
+Levente and Alex are running one at AGILE. The academic reading of "1st International
+Conference on X" is "first of this series", but it is ambiguous enough that the people
+best placed to object are the ones we are inviting.
+
+The formal title drops the ordinal: **International Conference on Discrete Global Grid
+Systems**, in `<title>`, `meta description`, `og:title`, the hero subline and both
+footers. It stays correct for 2029 and 2031 without an edit.
+
+"First" moves into prose, bound to DGGSCon rather than to the field:
+
+- Homepage, About, third paragraph: *"DGGSCon 2027, the first in the series, brings
+  together…"*
+- Call for participation, Overview, first sentence: *"DGGSCon 2027 is the first DGGSCon,
+  an international conference dedicated to Discrete Global Grid Systems (DGGS)."*
+
+A `no-primacy-claim` check fails on "1st international conference", "first international
+conference", "first conference dedicated" and "first-ever" on either page.
+
+**The private repository still carries the old claim** in
+`program/cfp/call-for-participation-draft.md`, `README.md` and
+`registration/registration-platform-options.md`. Fix those when they are next touched;
+the registration-platform blurb is the one that will be copied into a live system.
 
 ### Organizing committee
 
