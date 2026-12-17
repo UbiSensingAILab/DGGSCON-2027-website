@@ -28,7 +28,7 @@ const CMT = 'The Microsoft CMT service was used for managing the peer-reviewing 
 
 // The organizing committee, from the roster in the private planning repository.
 // Both pages must name the same people; a name dropped from one is a bug.
-const COMMITTEE = ['Steve Liang', 'Sara Saidi', 'Erin Li', 'Jérôme St-Louis'];
+const COMMITTEE = ['Steve Liang', 'Sara Saeedi', 'Erin Li', 'Jérôme St-Louis'];
 
 const VOID_TAGS = new Set(['meta', 'link', 'img', 'br', 'hr', 'input', 'source', 'area', 'col', 'base', 'embed', 'param', 'track', 'wbr']);
 

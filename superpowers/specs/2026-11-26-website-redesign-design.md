@@ -440,12 +440,18 @@ The homepage gains an `#organizers` section between Venue and Registration, and
 `Organizers` joins the nav — nav items and sections stay in the same order, which the
 `anchors` check enforces.
 
-Four members are named: **Dr. Steve Liang, Dr. Sara Saidi, Dr. Erin Li, Jérôme
+Four members are named: **Dr. Steve Liang, Dr. Sara Saeedi, Dr. Erin Li, Jérôme
 St-Louis**. The spellings come from the private planning repository
 (`committee/steering-committee-roster.md`, `committee/founding-history.md`, and the
-2026-10-30 minutes, which name "Dr. Sara Saidi" and "Dr. Steve Liang" as the two
-conference chairs). The call for participation's own source still reads "Other chairs:
-TBC", so the website is ahead of it; update the source when it is next revised.
+2026-10-30 minutes, which name both conference chairs). The call for participation's own
+source still reads "Other chairs: TBC", so the website is ahead of it; update the source
+when it is next revised.
+
+**Sara Saeedi, not Saidi.** The 2026-10-30 minutes spell it "Saidi" three times, so the
+site shipped the misspelling from 2026-12-04 to 2026-12-17, when Erin caught it. The
+roster now carries the correct spelling and is the authority; the minutes are left as
+written. The `committee-named` check pins all four spellings, so this one cannot come
+back silently.
 
 **Names only, no roles.** Erin asked for names for now. Three of the four roles are
 recorded — Steve and Sara as conference chairs, Erin as Programme Committee co-chair —
