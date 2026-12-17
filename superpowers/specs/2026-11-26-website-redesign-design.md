@@ -447,11 +447,11 @@ St-Louis**. The spellings come from the private planning repository
 source still reads "Other chairs: TBC", so the website is ahead of it; update the source
 when it is next revised.
 
-**Sara Saeedi, not Saidi.** The 2026-10-30 minutes spell it "Saidi" three times, so the
-site shipped the misspelling from 2026-12-04 to 2026-12-17, when Erin caught it. The
-roster now carries the correct spelling and is the authority; the minutes are left as
-written. The `committee-named` check pins all four spellings, so this one cannot come
-back silently.
+**Sara Saeedi, not Saidi.** The 2026-10-30 minutes spelled it "Saidi" three times, so the
+site shipped the misspelling from 2026-12-04 to 2026-12-17, when Erin caught it. Both the
+minutes and the roster were corrected, and the roster now carries full names so there is
+one authority to copy from. The `committee-named` check pins all four spellings, so this
+one cannot come back silently.
 
 **Names only, no roles.** Erin asked for names for now. Three of the four roles are
 recorded — Steve and Sara as conference chairs, Erin as Programme Committee co-chair —
