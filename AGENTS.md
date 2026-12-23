@@ -9,3 +9,9 @@
 - Do not invent speakers, sponsors, institutional endorsements, publication/indexing arrangements, submission deadlines or prices. Take every such detail from the call for participation or the private planning repository; if it is not there, leave it out and ask.
 - Respect keyboard access, visible focus, readable contrast, responsive layouts and reduced-motion preferences.
 - Validate local links and inspect desktop and mobile layouts before publishing changes.
+
+## Cache busting
+
+Both pages link the stylesheet as `assets/styles.css?v=N`. **Bump N in every page whenever
+`styles.css` changes**, or returning visitors keep the old stylesheet and the change appears not to
+have worked. The same applies to any other asset given a `?v=` query. Currently **v=10**.
