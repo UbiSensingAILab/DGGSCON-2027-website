@@ -114,7 +114,7 @@ h2{font-size:30px;font-weight:600;margin-bottom:20px}
   gap:24px;padding-block:13px;
 }
 .brand{display:flex;align-items:center;gap:13px;flex-shrink:0}
-.brand img{width:80px;height:auto}
+.brand img{height:54px;width:auto}
 .brand b{font-size:19px;font-weight:600;letter-spacing:-.3px}
 .site-header nav{
   display:flex;align-items:center;flex-wrap:wrap;
@@ -375,7 +375,7 @@ h2{font-size:30px;font-weight:600;margin-bottom:20px}
      well above the width where the header is meant to reflow. */
   .site-header nav{gap:16px;font-size:15px}
   .site-header nav .cta{padding:9px 13px}
-  .brand img{width:70px}
+  .brand img{height:48px}
   .brand b{font-size:18px}
   .cfp-topics{grid-template-columns:1fr;gap:32px}
 }
@@ -401,7 +401,7 @@ h2{font-size:30px;font-weight:600;margin-bottom:20px}
   .site-header{position:static}
   .site-header .shell{flex-wrap:wrap;gap:12px;padding-block:11px}
   .site-header nav{width:100%;gap:14px 16px;font-size:15px}
-  .brand img{width:64px}
+  .brand img{height:44px}
   .brand b{font-size:18px}
   .hero .shell{padding-block:40px 30px}
   .hero-meta{gap:0 10px;font-size:16px}
