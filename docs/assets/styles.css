@@ -234,6 +234,13 @@ h2{font-size:30px;font-weight:600;margin-bottom:20px}
 .host-calgary img{height:38px;filter:grayscale(1);mix-blend-mode:multiply;opacity:.78}
 .host-guelph img{height:52px;filter:grayscale(1) brightness(.42)}
 .hosts-note{margin:0;font-size:15px;color:var(--muted-light)}
+/* A sponsor with no supplied logo: set as a wordmark so it sits with the two
+   host lockups rather than reading as body text. */
+.host-text{
+  font-size:17px;font-weight:600;color:var(--muted);
+  border-bottom:1px solid var(--rule);
+}
+.host-text:hover{color:var(--pine);border-color:var(--pine)}
 
 /* --------------------------------------------------------------- footer */
 .site-footer{
@@ -245,6 +252,7 @@ h2{font-size:30px;font-weight:600;margin-bottom:20px}
 }
 .site-footer p{margin:0}
 .footer-id{line-height:1.7}
+.footer-links{line-height:1.9}
 .footer-id b{font-weight:600;color:#fff}
 .site-footer a{color:#e4efec;border-bottom:1px solid rgba(228,239,236,.4)}
 .site-footer a:hover{border-color:#e4efec}
