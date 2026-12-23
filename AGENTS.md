@@ -14,4 +14,4 @@
 
 Both pages link the stylesheet as `assets/styles.css?v=N`. **Bump N in every page whenever
 `styles.css` changes**, or returning visitors keep the old stylesheet and the change appears not to
-have worked. The same applies to any other asset given a `?v=` query. Currently **v=10**.
+have worked. The same applies to any other asset given a `?v=` query. Currently **v=11**.

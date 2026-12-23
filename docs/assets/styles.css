@@ -234,9 +234,12 @@ h2{font-size:30px;font-weight:600;margin-bottom:20px}
 .host-calgary img{height:38px;filter:grayscale(1);mix-blend-mode:multiply;opacity:.78}
 .host-guelph img{height:52px;filter:grayscale(1) brightness(.42)}
 .hosts-note{margin:0;font-size:15px;color:var(--muted-light)}
-/* Sized to balance its wordmark against the two host lockups, as above. */
-.host-ubisensing img{height:40px;filter:grayscale(1);opacity:.85}
-.host-ubisensing:hover img{filter:none;opacity:1}
+/* Trimmed to its artwork: their supplied file was 38% padding, which is why an
+   untrimmed 40px box rendered only 16px of visible mark. Set at 46px and
+   darkened slightly, because the pale ring of dots reads lighter than the two
+   crests; compared side by side at 40, 46 and 52px against both. */
+.host-ubisensing img{height:46px;filter:grayscale(1) brightness(.9)}
+.host-ubisensing:hover img{filter:none}
 
 /* --------------------------------------------------------------- footer */
 .site-footer{
@@ -250,15 +253,15 @@ h2{font-size:30px;font-weight:600;margin-bottom:20px}
 .footer-id{line-height:1.7}
 .footer-links{line-height:1.9}
 .footer-heading{font-weight:600;color:#fff}
-/* Scoped to .site-footer so it outranks the underlined link rule below. */
+/* Scoped to .site-footer so it outranks the underlined link rule below:
+   the icon alone, with no box, border or underline. */
 .site-footer .footer-social{
-  display:inline-flex;align-items:center;justify-content:center;
-  width:34px;height:34px;margin-top:8px;border-radius:4px;
-  color:var(--footer-text);border:1px solid rgba(201,218,215,.3);
-  transition:color .15s,border-color .15s,background .15s;
+  display:inline-block;margin-top:10px;
+  color:var(--footer-text);border:0;
+  transition:color .15s;
 }
-.site-footer .footer-social svg{width:19px;height:19px;display:block}
-.site-footer .footer-social:hover{color:#fff;border-color:#fff;background:rgba(255,255,255,.08)}
+.site-footer .footer-social svg{width:22px;height:22px;display:block}
+.site-footer .footer-social:hover{color:#fff}
 .footer-id b{font-weight:600;color:#fff}
 .site-footer a{color:#e4efec;border-bottom:1px solid rgba(228,239,236,.4)}
 .site-footer a:hover{border-color:#e4efec}
